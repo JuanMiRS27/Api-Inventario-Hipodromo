@@ -1,0 +1,53 @@
+.head {
+  margin-bottom: 16px;
+}
+
+.lead {
+  opacity: 0.75;
+  margin: 4px 0 0;
+}
+
+.empty {
+  max-width: 520px;
+}
+
+.empty mat-card-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.list {
+  display: grid;
+  gap: 12px;
+  max-width: 920px;
+}
+
+.order-card mat-card-content {
+  display: grid;
+  gap: 10px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.items {
+  display: grid;
+  gap: 6px;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 0.93rem;
+}
+
+.total {
+  padding-top: 6px;
+  border-top: 1px solid color-mix(in srgb, var(--mat-sys-outline) 35%, transparent);
+}

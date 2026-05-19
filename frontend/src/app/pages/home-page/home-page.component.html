@@ -1,0 +1,201 @@
+<section class="hero">
+  <div class="hero-inner">
+    <p class="hero-kicker">Marketplace equino</p>
+    <h1>Ejemplares de carrera y todo para su cuidado</h1>
+    <p class="hero-text">
+      Explora ejemplares por distancia y pista, y equipa tu cuadra con productos de higiene, alimentación,
+      veterinaria y más — en un solo lugar.
+    </p>
+    <div class="hero-actions">
+      <a mat-flat-button color="primary" [routerLink]="['/app', 'ejemplares']" class="hero-btn">
+        <mat-icon svgIcon="horseshoe" aria-hidden="true" />
+        Ver ejemplares
+      </a>
+      <a mat-stroked-button [routerLink]="['/app', 'productos']" class="hero-btn ghost">
+        <mat-icon>inventory_2</mat-icon>
+        Ir a la tienda
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  @for (s of statCards(); track s.label) {
+    <mat-card class="stat-card">
+      @if (s.isHorse) {
+        <mat-icon class="stat-ico" svgIcon="horseshoe" aria-hidden="true" />
+      } @else {
+        <mat-icon class="stat-ico">{{ s.icon }}</mat-icon>
+      }
+      <div class="stat-value">{{ s.value }}</div>
+      <div class="stat-label">{{ s.label }}</div>
+    </mat-card>
+  }
+</section>
+
+<section class="ops-strip">
+  <mat-card class="ops-card">
+    <mat-icon svgIcon="horseshoe" aria-hidden="true" />
+    <div>
+      <strong>Caballos de propiedad</strong>
+      <p>{{ ownedHorsePreview().length }} disponible(s) para inscripción</p>
+    </div>
+    <button mat-button type="button" (click)="goTo('ejemplares')">Ver ejemplares</button>
+  </mat-card>
+  <mat-card class="ops-card">
+    <mat-icon aria-hidden="true">flag</mat-icon>
+    <div>
+      <strong>Carreras abiertas</strong>
+      <p>{{ openRaceCount() }} activa(s) en este momento</p>
+    </div>
+    <button mat-button type="button" (click)="goTo('carreras')">Inscribir ahora</button>
+  </mat-card>
+  <mat-card class="ops-card">
+    <mat-icon aria-hidden="true">emoji_events</mat-icon>
+    <div>
+      <strong>Resultados publicados</strong>
+      <p>{{ finishedRaceCount() }} carrera(s) finalizada(s)</p>
+    </div>
+    <button mat-button type="button" (click)="goTo('carreras')">Ver resultados</button>
+  </mat-card>
+</section>
+
+<section class="block">
+  <div class="block-head">
+    <h2>Mis caballos de propiedad</h2>
+    <a mat-button [routerLink]="['/app', 'carreras']">Ir a carreras</a>
+  </div>
+  @if (ownedHorsePreview().length === 0) {
+    <p class="lead">Aún no tienes caballos de propiedad. Puedes comprar ejemplares desde el marketplace.</p>
+  } @else {
+    <div class="card-grid page-card-grid">
+      @for (o of ownedHorsePreview(); track o.ownershipId) {
+        <mat-card class="mini-card">
+          <div class="mini-media card-media">
+            <app-secure-img
+              [directSrc]="horsePhotoUrl(o.horseName)"
+              [apiPath]="o.photoUrl"
+              [hasPhoto]="o.hasPhoto"
+              [alt]="o.horseName"
+              fallback="https://placehold.co/400x240?text=Mi+Caballo"
+            />
+          </div>
+          <mat-card-content>
+            <h3>{{ o.horseName }}</h3>
+            <p class="mini-meta">{{ o.preferredDistance }} · {{ o.preferredTrack }} · {{ o.coatColor }}</p>
+            <p class="mini-ped">{{ o.father }} × {{ o.mother }}</p>
+            <p class="mini-price">Adquisición: {{ o.acquiredType }} · {{ o.acquiredAt | date : 'shortDate' }}</p>
+          </mat-card-content>
+        </mat-card>
+      }
+    </div>
+  }
+</section>
+
+<section class="block">
+  <h2>Categorías de productos</h2>
+  <p class="lead">Desde alimentación hasta herrajes — el inventario cubre toda la cadena de cuidado.</p>
+  <mat-chip-set class="chip-row" aria-label="Categorías">
+    @for (c of productCategories(); track c) {
+      <mat-chip>{{ c }}</mat-chip>
+    }
+  </mat-chip-set>
+</section>
+
+<section class="block">
+  <h2>Ejemplares por distancia preferida</h2>
+  <p class="lead">Ejemplares de sprint, milla, media y larga — césped y arena.</p>
+  <div class="dist-grid">
+    @for (d of distanceBreakdown(); track d.label) {
+      <div class="dist-card">
+        <span class="dist-label">{{ d.label }}</span>
+        <span class="dist-count">{{ d.count }}</span>
+      </div>
+    }
+  </div>
+</section>
+
+<section class="block">
+  <div class="block-head">
+    <h2>Destacados: ejemplares</h2>
+    <a mat-button [routerLink]="['/app', 'ejemplares']">Ver todos</a>
+  </div>
+  <div class="card-grid page-card-grid">
+    @for (h of featuredHorses(); track h.id) {
+      <mat-card class="mini-card" [routerLink]="['/app', 'ejemplares']" tabindex="0" role="link">
+        <div class="mini-media card-media">
+          <app-secure-img
+            [directSrc]="horsePhotoUrl(h.name)"
+            [apiPath]="h.photoUrl"
+            [hasPhoto]="h.hasPhoto"
+            [alt]="h.name"
+            fallback="https://placehold.co/400x240?text=Ejemplar"
+          />
+        </div>
+        <mat-card-content>
+          <h3>{{ h.name }}</h3>
+          <p class="mini-meta">{{ h.preferredDistance }} · {{ h.preferredTrack }}</p>
+          <p class="mini-ped">{{ h.father }} × {{ h.mother }}</p>
+          <p class="mini-price">{{ h.unitPrice | number : '1.2-2' }} USD</p>
+        </mat-card-content>
+      </mat-card>
+    }
+  </div>
+</section>
+
+<section class="block">
+  <div class="block-head">
+    <h2>Destacados: productos</h2>
+    <a mat-button [routerLink]="['/app', 'productos']">Ver catálogo</a>
+  </div>
+  <div class="card-grid page-card-grid">
+    @for (p of featuredProducts(); track p.id) {
+      <mat-card class="mini-card" [routerLink]="['/app', 'productos']" tabindex="0" role="link">
+        <div class="mini-media card-media">
+          <app-secure-img
+            [apiPath]="p.photoUrl"
+            [hasPhoto]="p.hasPhoto"
+            [alt]="p.name"
+            fallback="https://placehold.co/400x240?text=Producto"
+          />
+        </div>
+        <mat-card-content>
+          <h3>{{ p.name }}</h3>
+          <p class="mini-meta">{{ p.category }}</p>
+          <p class="mini-price">{{ p.unitPrice | number : '1.2-2' }} USD · Stock {{ p.stock }}</p>
+        </mat-card-content>
+      </mat-card>
+    }
+  </div>
+</section>
+
+<section class="block recent-wrap">
+  <mat-card class="recent-card">
+    <mat-card-header>
+      <mat-icon mat-card-avatar>history</mat-icon>
+      <mat-card-title>Visto recientemente</mat-card-title>
+      <mat-card-subtitle>Tus últimas visitas en el marketplace</mat-card-subtitle>
+    </mat-card-header>
+    <mat-card-content>
+      @if (recent.recent().length === 0) {
+        <p class="empty">Aún no has visitado productos o ejemplares. Explora las secciones de arriba.</p>
+      } @else {
+        <div class="recent-list">
+          @for (r of recent.recent(); track r.at + r.type + r.id) {
+            <div class="recent-row">
+              @if (r.type === 'horse') {
+                <mat-icon class="recent-ico" svgIcon="horseshoe" aria-hidden="true" />
+              } @else {
+                <mat-icon class="recent-ico">inventory_2</mat-icon>
+              }
+              <div class="recent-grow">
+                <strong>{{ r.label }}</strong>
+                <div class="muted">{{ r.at | date : 'short' }}</div>
+              </div>
+            </div>
+          }
+        </div>
+      }
+    </mat-card-content>
+  </mat-card>
+</section>

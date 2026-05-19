@@ -1,0 +1,107 @@
+{
+  "info": {
+    "_postman_id": "f8cfa8e4-c9f9-4d7e-9473-8d5b04db8f14",
+    "name": "Inventario Equino API (Roles)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Auth - Login Admin",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"email\": \"admin@inventario.com\",\n  \"password\": \"password\"\n}" },
+        "url": "{{baseUrl}}/api/v1/auth/login"
+      }
+    },
+    {
+      "name": "Auth - Register User",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"username\": \"newuser\",\n  \"email\": \"newuser@inventario.com\",\n  \"password\": \"password\"\n}" },
+        "url": "{{baseUrl}}/api/v1/auth/register"
+      }
+    },
+    {
+      "name": "Usuarios - Listar (ADMIN)",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+        "url": "{{baseUrl}}/api/v1/users"
+      }
+    },
+    {
+      "name": "Caballos - Crear",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{token}}" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Relampago\",\n  \"father\": \"Thunder\",\n  \"mother\": \"Luna\",\n  \"preferredDistance\": \"MILLAS\",\n  \"preferredTrack\": \"CESPED\",\n  \"coatColor\": \"Alazan\",\n  \"birthDate\": \"2021-03-20\",\n  \"createdByUserId\": 1\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/horses"
+      }
+    },
+    {
+      "name": "Productos - Crear",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{token}}" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Vitaminas Plus\",\n  \"category\": \"Suplemento\",\n  \"description\": \"Complejo vitaminico\",\n  \"unitPrice\": 45.50,\n  \"initialStock\": 30,\n  \"active\": true,\n  \"createdByUserId\": 1\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/products"
+      }
+    },
+    {
+      "name": "Inventario - Ajustar",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{token}}" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"movementType\": \"ENTRADA\",\n  \"quantity\": 10,\n  \"reason\": \"Reposicion\",\n  \"performedByUserId\": 1\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/products/1/stock-adjustments"
+      }
+    },
+    {
+      "name": "Ventas - Crear",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{token}}" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"customerName\": \"Cliente Hipodromo\",\n  \"createdByUserId\": 3,\n  \"lines\": [\n    { \"productId\": 1, \"quantity\": 2 }\n  ]\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/sales"
+      }
+    },
+    {
+      "name": "Logs - Auditoria",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+        "url": "{{baseUrl}}/api/v1/audit-logs"
+      }
+    }
+  ],
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:8080" },
+    { "key": "token", "value": "" }
+  ]
+}

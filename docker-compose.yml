@@ -1,0 +1,39 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: inventario-postgres
+    environment:
+      POSTGRES_DB: inventario_db
+      POSTGRES_USER: inventario_user
+      POSTGRES_PASSWORD: inventario_pass
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./database/init:/docker-entrypoint-initdb.d
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U inventario_user -d inventario_db"]
+      interval: 3s
+      timeout: 5s
+      retries: 15
+      start_period: 20s
+
+  api:
+    build: .
+    container_name: inventario-api
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DB_URL: jdbc:postgresql://postgres:5432/inventario_db
+      DB_USER: inventario_user
+      DB_PASSWORD: inventario_pass
+      SERVER_PORT: 8080
+    ports:
+      - "8080:8080"
+    volumes:
+      # Misma carpeta del host: fotos en storage/product-images (product-1.jpg, etc.) visibles dentro del contenedor
+      - ./storage/product-images:/app/storage/product-images
+
+volumes:
+  postgres_data:

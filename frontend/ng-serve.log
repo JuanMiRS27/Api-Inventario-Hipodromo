@@ -1,0 +1,1060 @@
+
+> frontend@0.0.0 start
+> ng serve --host 0.0.0.0 --port 4200 --proxy-config src/proxy.conf.json
+
+Node.js version v25.6.0 detected.
+Odd numbered Node.js versions will not enter LTS status and should not be used for production. For more information, please see https://nodejs.org/en/about/previous-releases/.
+[1m[33m
+Warning: This is a simple server for use in testing or debugging Angular applications
+locally. It hasn't been reviewed for security issues.
+
+Binding this server to an open connection can result in compromising your application or
+computer. Using a different host than the one passed to the "--host" flag might result in
+websocket connection issues. You might need to use "--disable-host-check" if that's the
+case.
+    [39m[22m
+[1m[33mComponent HMR has been enabled, see https://angular.dev/hmr for more info.[39m[22m
+[33m>[39m Building...
+[32m√[39m Building...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                        [2m | [22m [1mRaw size[22m
+[32mpolyfills.js[39m       [2m | [22m[2mpolyfills[22m                    [2m | [22m [36m89.77 kB[39m[2m | [22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m                       [2m | [22m [36m24.98 kB[39m[2m | [22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                         [2m | [22m  [36m8.13 kB[39m[2m | [22m
+[32mchunk-24U6NJ2C.js[39m  [2m | [22m[2m-[22m                            [2m | [22m  [36m4.06 kB[39m[2m | [22m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m                [2m | [22m[1m126.94 kB[22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                        [2m | [22m [1mRaw size[22m
+[32mchunk-RPL6HVCP.js[39m  [2m | [22m[2mcart-page-component[22m          [2m | [22m [36m46.84 kB[39m[2m | [22m
+[32mchunk-TPTWIZHW.js[39m  [2m | [22m[2mproducts-page-component[22m      [2m | [22m [36m38.74 kB[39m[2m | [22m
+[32mchunk-D5YVWBUX.js[39m  [2m | [22m[2mhome-page-component[22m          [2m | [22m [36m33.07 kB[39m[2m | [22m
+[32mchunk-TTS2MTH5.js[39m  [2m | [22m[2mhorses-page-component[22m        [2m | [22m [36m32.72 kB[39m[2m | [22m
+[32mchunk-YB6FT5V7.js[39m  [2m | [22m[2mshell-component[22m              [2m | [22m [36m32.69 kB[39m[2m | [22m
+[32mchunk-SFPCOCJT.js[39m  [2m | [22m[2mhorse-edit-page-component[22m    [2m | [22m [36m22.34 kB[39m[2m | [22m
+[32mchunk-ZJU4PE2Z.js[39m  [2m | [22m[2mproduct-edit-page-component[22m  [2m | [22m [36m21.27 kB[39m[2m | [22m
+[32mchunk-SP3ALWIO.js[39m  [2m | [22m[2musers-page-component[22m         [2m | [22m [36m16.59 kB[39m[2m | [22m
+[32mchunk-TATUQ5UZ.js[39m  [2m | [22m[2mdashboard-page-component[22m     [2m | [22m [36m16.23 kB[39m[2m | [22m
+[32mchunk-7O4PJ4ZR.js[39m  [2m | [22m[2minventory-page-component[22m     [2m | [22m [36m15.16 kB[39m[2m | [22m
+[32mchunk-K6GDIQNE.js[39m  [2m | [22m[2mauth-page-component[22m          [2m | [22m [36m14.74 kB[39m[2m | [22m
+[32mchunk-AP77H4RZ.js[39m  [2m | [22m[2mhorse-create-page-component[22m  [2m | [22m [36m13.52 kB[39m[2m | [22m
+[32mchunk-WSTNOHJT.js[39m  [2m | [22m[2mproduct-create-page-component[22m[2m | [22m [36m11.91 kB[39m[2m | [22m
+[32mchunk-Q2ECXJ65.js[39m  [2m | [22m[2m-[22m                            [2m | [22m  [36m7.39 kB[39m[2m | [22m
+[32mchunk-X7YTN4NB.js[39m  [2m | [22m[2m-[22m                            [2m | [22m  [36m5.11 kB[39m[2m | [22m
+[2m...and 3 more lazy chunks files. Use "--verbose" to show all the files.[22m
+
+Application bundle generation complete. [4.688 seconds]
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m4200[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://172.22.4.60:[1m4200[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://172.25.128.1:[1m4200[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m [36m9.02 kB[39m[2m | [22m
+
+Application bundle generation complete. [1.759 seconds]
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                        [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                         [2m | [22m [36m9.02 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                        [2m | [22m[1mRaw size[22m
+[32mchunk-J4TSO55R.js[39m  [2m | [22m[2mcart-page-component[22m          [2m | [22m[36m46.84 kB[39m[2m | [22m
+[32mchunk-OCW66VDZ.js[39m  [2m | [22m[2mproducts-page-component[22m      [2m | [22m[36m38.74 kB[39m[2m | [22m
+[32mchunk-CUB6XWXT.js[39m  [2m | [22m[2mhome-page-component[22m          [2m | [22m[36m33.07 kB[39m[2m | [22m
+[32mchunk-GSVRYDTJ.js[39m  [2m | [22m[2mhorses-page-component[22m        [2m | [22m[36m32.72 kB[39m[2m | [22m
+[32mchunk-YGYRBRD2.js[39m  [2m | [22m[2mshell-component[22m              [2m | [22m[36m32.69 kB[39m[2m | [22m
+[32mchunk-XMXFIQM3.js[39m  [2m | [22m[2mhorse-edit-page-component[22m    [2m | [22m[36m22.34 kB[39m[2m | [22m
+[32mchunk-4SOTNU5T.js[39m  [2m | [22m[2mproduct-edit-page-component[22m  [2m | [22m[36m21.27 kB[39m[2m | [22m
+[32mchunk-CFSE6BWN.js[39m  [2m | [22m[2musers-page-component[22m         [2m | [22m[36m16.59 kB[39m[2m | [22m
+[32mchunk-5QUDYIGE.js[39m  [2m | [22m[2mdashboard-page-component[22m     [2m | [22m[36m16.23 kB[39m[2m | [22m
+[32mchunk-HMLUI67T.js[39m  [2m | [22m[2minventory-page-component[22m     [2m | [22m[36m15.16 kB[39m[2m | [22m
+[32mchunk-DZ7JG6SM.js[39m  [2m | [22m[2mauth-page-component[22m          [2m | [22m[36m14.74 kB[39m[2m | [22m
+[32mchunk-MPGSXNCF.js[39m  [2m | [22m[2mhorse-create-page-component[22m  [2m | [22m[36m13.52 kB[39m[2m | [22m
+[32mchunk-GANQJE24.js[39m  [2m | [22m[2mproduct-create-page-component[22m[2m | [22m[36m11.91 kB[39m[2m | [22m
+[32mchunk-LBZJNVW2.js[39m  [2m | [22m[2m-[22m                            [2m | [22m [36m2.90 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.583 seconds]
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m               [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                [2m | [22m [36m9.02 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m               [2m | [22m[1mRaw size[22m
+[32mchunk-54ET5CUK.js[39m  [2m | [22m[2mcart-page-component[22m [2m | [22m[36m46.85 kB[39m[2m | [22m
+[32mchunk-LQFYFZG7.js[39m  [2m | [22m[2musers-page-component[22m[2m | [22m[36m16.60 kB[39m[2m | [22m
+[32mchunk-RQCSVAUF.js[39m  [2m | [22m[2mshell-component[22m     [2m | [22m [36m6.79 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.450 seconds]
+
+Page reload sent to client(s).
+[2m8:07:44[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32m✨ new dependencies optimized: [33mtslib[32m[39m
+[2m8:07:44[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32m✨ optimized dependencies changed. reloading[39m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                        [2m | [22m [1mRaw size[22m
+[32mpolyfills.js[39m       [2m | [22m[2mpolyfills[22m                    [2m | [22m [36m89.77 kB[39m[2m | [22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m                       [2m | [22m [36m24.98 kB[39m[2m | [22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                         [2m | [22m  [36m9.02 kB[39m[2m | [22m
+[32mchunk-24U6NJ2C.js[39m  [2m | [22m[2m-[22m                            [2m | [22m  [36m4.06 kB[39m[2m | [22m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m                [2m | [22m[1m127.83 kB[22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                        [2m | [22m [1mRaw size[22m
+[32mchunk-54ET5CUK.js[39m  [2m | [22m[2mcart-page-component[22m          [2m | [22m [36m46.85 kB[39m[2m | [22m
+[32mchunk-OCW66VDZ.js[39m  [2m | [22m[2mproducts-page-component[22m      [2m | [22m [36m38.74 kB[39m[2m | [22m
+[32mchunk-CUB6XWXT.js[39m  [2m | [22m[2mhome-page-component[22m          [2m | [22m [36m33.07 kB[39m[2m | [22m
+[32mchunk-GSVRYDTJ.js[39m  [2m | [22m[2mhorses-page-component[22m        [2m | [22m [36m32.72 kB[39m[2m | [22m
+[32mchunk-XMXFIQM3.js[39m  [2m | [22m[2mhorse-edit-page-component[22m    [2m | [22m [36m22.34 kB[39m[2m | [22m
+[32mchunk-4SOTNU5T.js[39m  [2m | [22m[2mproduct-edit-page-component[22m  [2m | [22m [36m21.27 kB[39m[2m | [22m
+[32mchunk-LQFYFZG7.js[39m  [2m | [22m[2musers-page-component[22m         [2m | [22m [36m16.60 kB[39m[2m | [22m
+[32mchunk-5QUDYIGE.js[39m  [2m | [22m[2mdashboard-page-component[22m     [2m | [22m [36m16.23 kB[39m[2m | [22m
+[32mchunk-HMLUI67T.js[39m  [2m | [22m[2minventory-page-component[22m     [2m | [22m [36m15.16 kB[39m[2m | [22m
+[32mchunk-DZ7JG6SM.js[39m  [2m | [22m[2mauth-page-component[22m          [2m | [22m [36m14.74 kB[39m[2m | [22m
+[32mchunk-MPGSXNCF.js[39m  [2m | [22m[2mhorse-create-page-component[22m  [2m | [22m [36m13.52 kB[39m[2m | [22m
+[32mchunk-GANQJE24.js[39m  [2m | [22m[2mproduct-create-page-component[22m[2m | [22m [36m11.91 kB[39m[2m | [22m
+[32mchunk-Q2ECXJ65.js[39m  [2m | [22m[2m-[22m                            [2m | [22m  [36m7.39 kB[39m[2m | [22m
+[32mchunk-RQCSVAUF.js[39m  [2m | [22m[2mshell-component[22m              [2m | [22m  [36m6.79 kB[39m[2m | [22m
+[32mchunk-X7YTN4NB.js[39m  [2m | [22m[2m-[22m                            [2m | [22m  [36m5.11 kB[39m[2m | [22m
+[2m...and 3 more lazy chunks files. Use "--verbose" to show all the files.[22m
+
+Application bundle generation complete. [0.010 seconds]
+
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m          [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m           [2m | [22m [36m9.02 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m          [2m | [22m[1mRaw size[22m
+[32mchunk-6ELZ2BKF.js[39m  [2m | [22m[2mshell-component[22m[2m | [22m[36m33.64 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.609 seconds]
+
+Component update sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                   [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                    [2m | [22m [36m9.02 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                   [2m | [22m[1mRaw size[22m
+[32mchunk-ITIIT667.js[39m  [2m | [22m[2mdashboard-page-component[22m[2m | [22m[36m16.23 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.564 seconds]
+
+Component update sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m              [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m               [2m | [22m [36m9.02 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m              [2m | [22m[1mRaw size[22m
+[32mchunk-PIANOSB6.js[39m  [2m | [22m[2mhome-page-component[22m[2m | [22m[36m33.09 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.586 seconds]
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m              [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m               [2m | [22m [36m9.02 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m              [2m | [22m[1mRaw size[22m
+[32mchunk-HDWER5IW.js[39m  [2m | [22m[2mhome-page-component[22m[2m | [22m[36m34.58 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.440 seconds]
+
+Component update sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                 [2m | [22m [36m9.02 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                [2m | [22m[1mRaw size[22m
+[32mchunk-C34P23EJ.js[39m  [2m | [22m[2mhorses-page-component[22m[2m | [22m[36m32.74 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.620 seconds]
+
+Component update sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                        [2m | [22m [1mRaw size[22m
+[32mpolyfills.js[39m       [2m | [22m[2mpolyfills[22m                    [2m | [22m [36m89.77 kB[39m[2m | [22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m                       [2m | [22m [36m24.98 kB[39m[2m | [22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                         [2m | [22m  [36m9.02 kB[39m[2m | [22m
+[32mchunk-24U6NJ2C.js[39m  [2m | [22m[2m-[22m                            [2m | [22m  [36m4.06 kB[39m[2m | [22m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m                [2m | [22m[1m127.83 kB[22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                        [2m | [22m [1mRaw size[22m
+[32mchunk-54ET5CUK.js[39m  [2m | [22m[2mcart-page-component[22m          [2m | [22m [36m46.85 kB[39m[2m | [22m
+[32mchunk-OCW66VDZ.js[39m  [2m | [22m[2mproducts-page-component[22m      [2m | [22m [36m38.74 kB[39m[2m | [22m
+[32mchunk-HDWER5IW.js[39m  [2m | [22m[2mhome-page-component[22m          [2m | [22m [36m34.58 kB[39m[2m | [22m
+[32mchunk-6ELZ2BKF.js[39m  [2m | [22m[2mshell-component[22m              [2m | [22m [36m33.64 kB[39m[2m | [22m
+[32mchunk-C34P23EJ.js[39m  [2m | [22m[2mhorses-page-component[22m        [2m | [22m [36m32.74 kB[39m[2m | [22m
+[32mchunk-XMXFIQM3.js[39m  [2m | [22m[2mhorse-edit-page-component[22m    [2m | [22m [36m22.34 kB[39m[2m | [22m
+[32mchunk-4SOTNU5T.js[39m  [2m | [22m[2mproduct-edit-page-component[22m  [2m | [22m [36m21.27 kB[39m[2m | [22m
+[32mchunk-LQFYFZG7.js[39m  [2m | [22m[2musers-page-component[22m         [2m | [22m [36m16.60 kB[39m[2m | [22m
+[32mchunk-ITIIT667.js[39m  [2m | [22m[2mdashboard-page-component[22m     [2m | [22m [36m16.23 kB[39m[2m | [22m
+[32mchunk-HMLUI67T.js[39m  [2m | [22m[2minventory-page-component[22m     [2m | [22m [36m15.16 kB[39m[2m | [22m
+[32mchunk-DZ7JG6SM.js[39m  [2m | [22m[2mauth-page-component[22m          [2m | [22m [36m14.74 kB[39m[2m | [22m
+[32mchunk-MPGSXNCF.js[39m  [2m | [22m[2mhorse-create-page-component[22m  [2m | [22m [36m13.52 kB[39m[2m | [22m
+[32mchunk-GANQJE24.js[39m  [2m | [22m[2mproduct-create-page-component[22m[2m | [22m [36m11.91 kB[39m[2m | [22m
+[32mchunk-Q2ECXJ65.js[39m  [2m | [22m[2m-[22m                            [2m | [22m  [36m7.39 kB[39m[2m | [22m
+[32mchunk-X7YTN4NB.js[39m  [2m | [22m[2m-[22m                            [2m | [22m  [36m5.11 kB[39m[2m | [22m
+[2m...and 3 more lazy chunks files. Use "--verbose" to show all the files.[22m
+
+Application bundle generation complete. [0.641 seconds]
+
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                        [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                         [2m | [22m [36m9.02 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                        [2m | [22m[1mRaw size[22m
+[32mchunk-5U3NU4MN.js[39m  [2m | [22m[2mcart-page-component[22m          [2m | [22m[36m46.85 kB[39m[2m | [22m
+[32mchunk-UPFFKYB3.js[39m  [2m | [22m[2mproducts-page-component[22m      [2m | [22m[36m38.74 kB[39m[2m | [22m
+[32mchunk-ESM7EINJ.js[39m  [2m | [22m[2mhome-page-component[22m          [2m | [22m[36m34.58 kB[39m[2m | [22m
+[32mchunk-CVEZRAMM.js[39m  [2m | [22m[2mshell-component[22m              [2m | [22m[36m33.64 kB[39m[2m | [22m
+[32mchunk-RHTXTMGZ.js[39m  [2m | [22m[2mhorses-page-component[22m        [2m | [22m[36m32.74 kB[39m[2m | [22m
+[32mchunk-7FVQSZO7.js[39m  [2m | [22m[2mhorse-edit-page-component[22m    [2m | [22m[36m22.34 kB[39m[2m | [22m
+[32mchunk-TAPYROAA.js[39m  [2m | [22m[2mproduct-edit-page-component[22m  [2m | [22m[36m21.27 kB[39m[2m | [22m
+[32mchunk-PR6FBIYP.js[39m  [2m | [22m[2musers-page-component[22m         [2m | [22m[36m16.60 kB[39m[2m | [22m
+[32mchunk-GC343NCN.js[39m  [2m | [22m[2mdashboard-page-component[22m     [2m | [22m[36m16.23 kB[39m[2m | [22m
+[32mchunk-Y5ZKEGPP.js[39m  [2m | [22m[2minventory-page-component[22m     [2m | [22m[36m15.16 kB[39m[2m | [22m
+[32mchunk-H4P4RYPT.js[39m  [2m | [22m[2mauth-page-component[22m          [2m | [22m[36m14.74 kB[39m[2m | [22m
+[32mchunk-VX6T5HSX.js[39m  [2m | [22m[2mhorse-create-page-component[22m  [2m | [22m[36m13.52 kB[39m[2m | [22m
+[32mchunk-2M5WL7XE.js[39m  [2m | [22m[2mproduct-create-page-component[22m[2m | [22m[36m11.91 kB[39m[2m | [22m
+[32mchunk-NEWDY7AT.js[39m  [2m | [22m[2m-[22m                            [2m | [22m [36m3.32 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.413 seconds]
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.218 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "./pages/races-page/races-page.component"[0m
+
+    src/app/app.routes.ts:33:44:
+[37m      33 │ ... => import([32m'./pages/races-page/races-page.component'[37m).then((m) ...
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './pages/races-page/races-page.component' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.routes.ts:40:17:
+[37m      40 │ ...    import([32m'./pages/races-page/races-page.component'[37m).then((m) ...
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.441 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "./pages/races-page/races-page.component"[0m
+
+    src/app/app.routes.ts:33:44:
+[37m      33 │ ... => import([32m'./pages/races-page/races-page.component'[37m).then((m) ...
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './pages/races-page/races-page.component' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.routes.ts:40:17:
+[37m      40 │ ...    import([32m'./pages/races-page/races-page.component'[37m).then((m) ...
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.403 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './pages/races-page/races-page.component' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.routes.ts:40:17:
+[37m      40 │ ...    import([32m'./pages/races-page/races-page.component'[37m).then((m) ...
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.403 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './pages/races-page/races-page.component' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.routes.ts:40:17:
+[37m      40 │ ...    import([32m'./pages/races-page/races-page.component'[37m).then((m) ...
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                        [2m | [22m [1mRaw size[22m
+[32mpolyfills.js[39m       [2m | [22m[2mpolyfills[22m                    [2m | [22m [36m89.77 kB[39m[2m | [22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m                       [2m | [22m [36m24.98 kB[39m[2m | [22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                         [2m | [22m  [36m9.15 kB[39m[2m | [22m
+[32mchunk-24U6NJ2C.js[39m  [2m | [22m[2m-[22m                            [2m | [22m  [36m4.06 kB[39m[2m | [22m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m                [2m | [22m[1m127.96 kB[22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                        [2m | [22m [1mRaw size[22m
+[32mchunk-5U3NU4MN.js[39m  [2m | [22m[2mcart-page-component[22m          [2m | [22m [36m46.85 kB[39m[2m | [22m
+[32mchunk-FQSNXOSJ.js[39m  [2m | [22m[2mhome-page-component[22m          [2m | [22m [36m39.03 kB[39m[2m | [22m
+[32mchunk-R6JYZZJQ.js[39m  [2m | [22m[2mproducts-page-component[22m      [2m | [22m [36m38.78 kB[39m[2m | [22m
+[32mchunk-IO4CAEJB.js[39m  [2m | [22m[2mraces-page-component[22m         [2m | [22m [36m35.32 kB[39m[2m | [22m
+[32mchunk-F67GBHVM.js[39m  [2m | [22m[2mhorses-page-component[22m        [2m | [22m [36m33.74 kB[39m[2m | [22m
+[32mchunk-LGU3K6I4.js[39m  [2m | [22m[2mshell-component[22m              [2m | [22m [36m33.70 kB[39m[2m | [22m
+[32mchunk-7FVQSZO7.js[39m  [2m | [22m[2mhorse-edit-page-component[22m    [2m | [22m [36m22.34 kB[39m[2m | [22m
+[32mchunk-TAPYROAA.js[39m  [2m | [22m[2mproduct-edit-page-component[22m  [2m | [22m [36m21.27 kB[39m[2m | [22m
+[32mchunk-PR6FBIYP.js[39m  [2m | [22m[2musers-page-component[22m         [2m | [22m [36m16.60 kB[39m[2m | [22m
+[32mchunk-GC343NCN.js[39m  [2m | [22m[2mdashboard-page-component[22m     [2m | [22m [36m16.23 kB[39m[2m | [22m
+[32mchunk-Y5ZKEGPP.js[39m  [2m | [22m[2minventory-page-component[22m     [2m | [22m [36m15.16 kB[39m[2m | [22m
+[32mchunk-H4P4RYPT.js[39m  [2m | [22m[2mauth-page-component[22m          [2m | [22m [36m14.74 kB[39m[2m | [22m
+[32mchunk-VX6T5HSX.js[39m  [2m | [22m[2mhorse-create-page-component[22m  [2m | [22m [36m13.52 kB[39m[2m | [22m
+[32mchunk-2M5WL7XE.js[39m  [2m | [22m[2mproduct-create-page-component[22m[2m | [22m [36m11.91 kB[39m[2m | [22m
+[32mchunk-MNJIBONE.js[39m  [2m | [22m[2m-[22m                            [2m | [22m  [36m6.13 kB[39m[2m | [22m
+[2m...and 5 more lazy chunks files. Use "--verbose" to show all the files.[22m
+
+Application bundle generation complete. [0.876 seconds]
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mTS-998113: DatePipe is not used within the template of RacesPageComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/races-page/races-page.component.ts:27:4:
+[37m      27 │     [32mDatePipe[37m,
+         ╵     [32m~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/races-page/races-page.component.ts:98:68:
+[37m      98 │ ...e]="podiumByRace()[race.id]?.[32mfirst[37m ?? null" (valueChange)="setP...
+         ╵                                 [32m~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/races-page/races-page.component.ts:106:68:
+[37m      106 │ ...]="podiumByRace()[race.id]?.[32msecond[37m ?? null" (valueChange)="set...
+          ╵                                [32m~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/races-page/races-page.component.ts:115:68:
+[37m      115 │ ...e]="podiumByRace()[race.id]?.[32mthird[37m ?? null" (valueChange)="set...
+          ╵                                 [32m~~~~~[0m
+
+[39m[22m
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.697 seconds]
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mTS-998113: DatePipe is not used within the template of RacesPageComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/races-page/races-page.component.ts:27:4:
+[37m      27 │     [32mDatePipe[37m,
+         ╵     [32m~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/races-page/races-page.component.ts:98:68:
+[37m      98 │ ...e]="podiumByRace()[race.id]?.[32mfirst[37m ?? null" (valueChange)="setP...
+         ╵                                 [32m~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/races-page/races-page.component.ts:106:68:
+[37m      106 │ ...]="podiumByRace()[race.id]?.[32msecond[37m ?? null" (valueChange)="set...
+          ╵                                [32m~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/races-page/races-page.component.ts:115:68:
+[37m      115 │ ...e]="podiumByRace()[race.id]?.[32mthird[37m ?? null" (valueChange)="set...
+          ╵                                 [32m~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "./pages/dashboard-page/dashboard-page.component"[0m
+
+    src/app/app.routes.ts:38:44:
+[37m      38 │ ...=> import([32m'./pages/dashboard-page/dashboard-page.component'[37m).th...
+         ╵              [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './pages/dashboard-page/dashboard-page.component' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.routes.ts:46:17:
+[37m      46 │ ...   import([32m'./pages/dashboard-page/dashboard-page.component'[37m).th...
+         ╵              [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.002 seconds]
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mTS-998113: DatePipe is not used within the template of RacesPageComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/races-page/races-page.component.ts:27:4:
+[37m      27 │     [32mDatePipe[37m,
+         ╵     [32m~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/races-page/races-page.component.ts:98:68:
+[37m      98 │ ...e]="podiumByRace()[race.id]?.[32mfirst[37m ?? null" (valueChange)="setP...
+         ╵                                 [32m~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/races-page/races-page.component.ts:106:68:
+[37m      106 │ ...]="podiumByRace()[race.id]?.[32msecond[37m ?? null" (valueChange)="set...
+          ╵                                [32m~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/races-page/races-page.component.ts:115:68:
+[37m      115 │ ...e]="podiumByRace()[race.id]?.[32mthird[37m ?? null" (valueChange)="set...
+          ╵                                 [32m~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "./pages/dashboard-page/dashboard-page.component"[0m
+
+    src/app/app.routes.ts:38:44:
+[37m      38 │ ...=> import([32m'./pages/dashboard-page/dashboard-page.component'[37m).th...
+         ╵              [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './pages/dashboard-page/dashboard-page.component' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.routes.ts:46:17:
+[37m      46 │ ...   import([32m'./pages/dashboard-page/dashboard-page.component'[37m).th...
+         ╵              [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.581 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './pages/dashboard-page/dashboard-page.component' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.routes.ts:46:17:
+[37m      46 │ ...   import([32m'./pages/dashboard-page/dashboard-page.component'[37m).th...
+         ╵              [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.529 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './pages/dashboard-page/dashboard-page.component' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.routes.ts:46:17:
+[37m      46 │ ...   import([32m'./pages/dashboard-page/dashboard-page.component'[37m).th...
+         ╵              [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                        [2m | [22m [1mRaw size[22m
+[32mpolyfills.js[39m       [2m | [22m[2mpolyfills[22m                    [2m | [22m [36m89.77 kB[39m[2m | [22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m                       [2m | [22m [36m24.98 kB[39m[2m | [22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                         [2m | [22m  [36m9.15 kB[39m[2m | [22m
+[32mchunk-24U6NJ2C.js[39m  [2m | [22m[2m-[22m                            [2m | [22m  [36m4.06 kB[39m[2m | [22m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m                [2m | [22m[1m127.96 kB[22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                        [2m | [22m [1mRaw size[22m
+[32mchunk-5U3NU4MN.js[39m  [2m | [22m[2mcart-page-component[22m          [2m | [22m [36m46.85 kB[39m[2m | [22m
+[32mchunk-FQSNXOSJ.js[39m  [2m | [22m[2mhome-page-component[22m          [2m | [22m [36m39.03 kB[39m[2m | [22m
+[32mchunk-R6JYZZJQ.js[39m  [2m | [22m[2mproducts-page-component[22m      [2m | [22m [36m38.78 kB[39m[2m | [22m
+[32mchunk-F67GBHVM.js[39m  [2m | [22m[2mhorses-page-component[22m        [2m | [22m [36m33.74 kB[39m[2m | [22m
+[32mchunk-LGU3K6I4.js[39m  [2m | [22m[2mshell-component[22m              [2m | [22m [36m33.70 kB[39m[2m | [22m
+[32mchunk-HUIYNMCA.js[39m  [2m | [22m[2mdashboard-page-component[22m     [2m | [22m [36m31.23 kB[39m[2m | [22m
+[32mchunk-SFNF64OM.js[39m  [2m | [22m[2mraces-page-component[22m         [2m | [22m [36m24.97 kB[39m[2m | [22m
+[32mchunk-7FVQSZO7.js[39m  [2m | [22m[2mhorse-edit-page-component[22m    [2m | [22m [36m22.34 kB[39m[2m | [22m
+[32mchunk-TAPYROAA.js[39m  [2m | [22m[2mproduct-edit-page-component[22m  [2m | [22m [36m21.27 kB[39m[2m | [22m
+[32mchunk-PR6FBIYP.js[39m  [2m | [22m[2musers-page-component[22m         [2m | [22m [36m16.60 kB[39m[2m | [22m
+[32mchunk-Y5ZKEGPP.js[39m  [2m | [22m[2minventory-page-component[22m     [2m | [22m [36m15.16 kB[39m[2m | [22m
+[32mchunk-H4P4RYPT.js[39m  [2m | [22m[2mauth-page-component[22m          [2m | [22m [36m14.74 kB[39m[2m | [22m
+[32mchunk-VX6T5HSX.js[39m  [2m | [22m[2mhorse-create-page-component[22m  [2m | [22m [36m13.52 kB[39m[2m | [22m
+[32mchunk-2M5WL7XE.js[39m  [2m | [22m[2mproduct-create-page-component[22m[2m | [22m [36m11.91 kB[39m[2m | [22m
+[32mchunk-MNJIBONE.js[39m  [2m | [22m[2m-[22m                            [2m | [22m  [36m6.13 kB[39m[2m | [22m
+[2m...and 5 more lazy chunks files. Use "--verbose" to show all the files.[22m
+
+Application bundle generation complete. [0.826 seconds]
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                   [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                    [2m | [22m [36m9.15 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                   [2m | [22m[1mRaw size[22m
+[32mchunk-IXGB4XXG.js[39m  [2m | [22m[2mdashboard-page-component[22m[2m | [22m[36m41.82 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.793 seconds]
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                  [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                   [2m | [22m [36m9.15 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                  [2m | [22m[1mRaw size[22m
+[32mchunk-THPGTIIG.js[39m  [2m | [22m[2mcart-page-component[22m    [2m | [22m[36m46.85 kB[39m[2m | [22m
+[32mchunk-TR2JQERF.js[39m  [2m | [22m[2mproducts-page-component[22m[2m | [22m[36m38.78 kB[39m[2m | [22m
+[32mchunk-X4TCXFVF.js[39m  [2m | [22m[2mhorses-page-component[22m  [2m | [22m[36m33.74 kB[39m[2m | [22m
+[32mchunk-BE3WUHV4.js[39m  [2m | [22m[2mshell-component[22m        [2m | [22m[36m33.70 kB[39m[2m | [22m
+[32mchunk-HCSZSA6T.js[39m  [2m | [22m[2m-[22m                      [2m | [22m [36m4.12 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.571 seconds]
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m              [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m               [2m | [22m [36m9.15 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m              [2m | [22m[1mRaw size[22m
+[32mchunk-SWET3JUL.js[39m  [2m | [22m[2mhome-page-component[22m[2m | [22m[36m39.23 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.411 seconds]
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m              [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m               [2m | [22m [36m9.15 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m              [2m | [22m[1mRaw size[22m
+[32mchunk-FBPVTGMJ.js[39m  [2m | [22m[2mhome-page-component[22m[2m | [22m[36m42.63 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.496 seconds]
+
+Component update sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.376 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS-992008: Could not find stylesheet file './home-page.component.scss'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/home-page/home-page.component.ts:27:12:
+[37m      27 │   styleUrl: [32m'./home-page.component.scss'[37m,
+         ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.001 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS-992008: Could not find stylesheet file './home-page.component.scss'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/home-page/home-page.component.ts:27:12:
+[37m      27 │   styleUrl: [32m'./home-page.component.scss'[37m,
+         ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.616 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "./pages/dashboard-page/dashboard-page.component"[0m
+
+    src/app/app.routes.ts:38:44:
+[37m      38 │ ...=> import([32m'./pages/dashboard-page/dashboard-page.component'[37m).th...
+         ╵              [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './pages/dashboard-page/dashboard-page.component' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.routes.ts:46:17:
+[37m      46 │ ...   import([32m'./pages/dashboard-page/dashboard-page.component'[37m).th...
+         ╵              [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS-992008: Could not find stylesheet file './home-page.component.scss'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/home-page/home-page.component.ts:27:12:
+[37m      27 │   styleUrl: [32m'./home-page.component.scss'[37m,
+         ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.000 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "./pages/dashboard-page/dashboard-page.component"[0m
+
+    src/app/app.routes.ts:38:44:
+[37m      38 │ ...=> import([32m'./pages/dashboard-page/dashboard-page.component'[37m).th...
+         ╵              [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './pages/dashboard-page/dashboard-page.component' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.routes.ts:46:17:
+[37m      46 │ ...   import([32m'./pages/dashboard-page/dashboard-page.component'[37m).th...
+         ╵              [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS-992008: Could not find stylesheet file './home-page.component.scss'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/home-page/home-page.component.ts:27:12:
+[37m      27 │   styleUrl: [32m'./home-page.component.scss'[37m,
+         ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.698 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "./pages/races-page/races-page.component"[0m
+
+    src/app/app.routes.ts:33:44:
+[37m      33 │ ... => import([32m'./pages/races-page/races-page.component'[37m).then((m) ...
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './pages/races-page/races-page.component' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.routes.ts:40:17:
+[37m      40 │ ...    import([32m'./pages/races-page/races-page.component'[37m).then((m) ...
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS-992008: Could not find stylesheet file './home-page.component.scss'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/home-page/home-page.component.ts:27:12:
+[37m      27 │   styleUrl: [32m'./home-page.component.scss'[37m,
+         ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.001 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "./pages/races-page/races-page.component"[0m
+
+    src/app/app.routes.ts:33:44:
+[37m      33 │ ... => import([32m'./pages/races-page/races-page.component'[37m).then((m) ...
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './pages/races-page/races-page.component' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.routes.ts:40:17:
+[37m      40 │ ...    import([32m'./pages/races-page/races-page.component'[37m).then((m) ...
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS-992008: Could not find stylesheet file './home-page.component.scss'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/home-page/home-page.component.ts:27:12:
+[37m      27 │   styleUrl: [32m'./home-page.component.scss'[37m,
+         ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.495 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './pages/races-page/races-page.component' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.routes.ts:40:17:
+[37m      40 │ ...    import([32m'./pages/races-page/races-page.component'[37m).then((m) ...
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS-992008: Could not find stylesheet file './home-page.component.scss'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/home-page/home-page.component.ts:27:12:
+[37m      27 │   styleUrl: [32m'./home-page.component.scss'[37m,
+         ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.402 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './pages/races-page/races-page.component' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.routes.ts:40:17:
+[37m      40 │ ...    import([32m'./pages/races-page/races-page.component'[37m).then((m) ...
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS-992008: Could not find stylesheet file './home-page.component.scss'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/home-page/home-page.component.ts:27:12:
+[37m      27 │   styleUrl: [32m'./home-page.component.scss'[37m,
+         ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.366 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './pages/races-page/races-page.component' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.routes.ts:40:17:
+[37m      40 │ ...    import([32m'./pages/races-page/races-page.component'[37m).then((m) ...
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS-992008: Could not find stylesheet file './home-page.component.scss'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/home-page/home-page.component.ts:27:12:
+[37m      27 │   styleUrl: [32m'./home-page.component.scss'[37m,
+         ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.001 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './pages/races-page/races-page.component' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.routes.ts:40:17:
+[37m      40 │ ...    import([32m'./pages/races-page/races-page.component'[37m).then((m) ...
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS-992008: Could not find stylesheet file './home-page.component.scss'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/home-page/home-page.component.ts:27:12:
+[37m      27 │   styleUrl: [32m'./home-page.component.scss'[37m,
+         ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.314 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './pages/races-page/races-page.component' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.routes.ts:40:17:
+[37m      40 │ ...    import([32m'./pages/races-page/races-page.component'[37m).then((m) ...
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS-992008: Could not find stylesheet file './home-page.component.scss'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/home-page/home-page.component.ts:27:12:
+[37m      27 │   styleUrl: [32m'./home-page.component.scss'[37m,
+         ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.271 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './pages/races-page/races-page.component' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.routes.ts:40:17:
+[37m      40 │ ...    import([32m'./pages/races-page/races-page.component'[37m).then((m) ...
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS-992008: Could not find stylesheet file './home-page.component.scss'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/home-page/home-page.component.ts:27:12:
+[37m      27 │   styleUrl: [32m'./home-page.component.scss'[37m,
+         ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.001 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './pages/races-page/races-page.component' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.routes.ts:40:17:
+[37m      40 │ ...    import([32m'./pages/races-page/races-page.component'[37m).then((m) ...
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS-992008: Could not find stylesheet file './home-page.component.scss'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/home-page/home-page.component.ts:27:12:
+[37m      27 │   styleUrl: [32m'./home-page.component.scss'[37m,
+         ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.001 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './pages/races-page/races-page.component' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.routes.ts:40:17:
+[37m      40 │ ...    import([32m'./pages/races-page/races-page.component'[37m).then((m) ...
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS-992008: Could not find stylesheet file './home-page.component.scss'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/home-page/home-page.component.ts:27:12:
+[37m      27 │   styleUrl: [32m'./home-page.component.scss'[37m,
+         ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.545 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './pages/races-page/races-page.component' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.routes.ts:40:17:
+[37m      40 │ ...    import([32m'./pages/races-page/races-page.component'[37m).then((m) ...
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS-992008: Could not find stylesheet file './home-page.component.scss'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/home-page/home-page.component.ts:27:12:
+[37m      27 │   styleUrl: [32m'./home-page.component.scss'[37m,
+         ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.337 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './pages/races-page/races-page.component' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.routes.ts:40:17:
+[37m      40 │ ...    import([32m'./pages/races-page/races-page.component'[37m).then((m) ...
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS-992008: Could not find stylesheet file './home-page.component.scss'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/home-page/home-page.component.ts:27:12:
+[37m      27 │   styleUrl: [32m'./home-page.component.scss'[37m,
+         ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.314 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './pages/races-page/races-page.component' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.routes.ts:40:17:
+[37m      40 │ ...    import([32m'./pages/races-page/races-page.component'[37m).then((m) ...
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS-992008: Could not find stylesheet file './home-page.component.scss'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/home-page/home-page.component.ts:27:12:
+[37m      27 │   styleUrl: [32m'./home-page.component.scss'[37m,
+         ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.330 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './pages/races-page/races-page.component' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.routes.ts:40:17:
+[37m      40 │ ...    import([32m'./pages/races-page/races-page.component'[37m).then((m) ...
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS-992008: Could not find stylesheet file './home-page.component.scss'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/home-page/home-page.component.ts:27:12:
+[37m      27 │   styleUrl: [32m'./home-page.component.scss'[37m,
+         ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.644 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './pages/races-page/races-page.component' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.routes.ts:40:17:
+[37m      40 │ ...    import([32m'./pages/races-page/races-page.component'[37m).then((m) ...
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS-992008: Could not find stylesheet file './home-page.component.scss'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/home-page/home-page.component.ts:27:12:
+[37m      27 │   styleUrl: [32m'./home-page.component.scss'[37m,
+         ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.685 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS-992008: Could not find stylesheet file './home-page.component.scss'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/home-page/home-page.component.ts:27:12:
+[37m      27 │   styleUrl: [32m'./home-page.component.scss'[37m,
+         ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.540 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS-992008: Could not find stylesheet file './home-page.component.scss'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/home-page/home-page.component.ts:27:12:
+[37m      27 │   styleUrl: [32m'./home-page.component.scss'[37m,
+         ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.380 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS-992008: Could not find stylesheet file './home-page.component.scss'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/home-page/home-page.component.ts:27:12:
+[37m      27 │   styleUrl: [32m'./home-page.component.scss'[37m,
+         ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.273 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS-992008: Could not find stylesheet file './home-page.component.scss'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/home-page/home-page.component.ts:27:12:
+[37m      27 │   styleUrl: [32m'./home-page.component.scss'[37m,
+         ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.285 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS-992008: Could not find stylesheet file './home-page.component.scss'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/home-page/home-page.component.ts:27:12:
+[37m      27 │   styleUrl: [32m'./home-page.component.scss'[37m,
+         ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                        [2m | [22m [1mRaw size[22m
+[32mpolyfills.js[39m       [2m | [22m[2mpolyfills[22m                    [2m | [22m [36m89.77 kB[39m[2m | [22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m                       [2m | [22m [36m24.98 kB[39m[2m | [22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                         [2m | [22m  [36m9.33 kB[39m[2m | [22m
+[32mchunk-24U6NJ2C.js[39m  [2m | [22m[2m-[22m                            [2m | [22m  [36m4.06 kB[39m[2m | [22m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m                [2m | [22m[1m128.14 kB[22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                        [2m | [22m [1mRaw size[22m
+[32mchunk-Y6HWGTII.js[39m  [2m | [22m[2mraces-page-component[22m         [2m | [22m [36m48.85 kB[39m[2m | [22m
+[32mchunk-THPGTIIG.js[39m  [2m | [22m[2mcart-page-component[22m          [2m | [22m [36m46.85 kB[39m[2m | [22m
+[32mchunk-LF4QDH5Z.js[39m  [2m | [22m[2mhome-page-component[22m          [2m | [22m [36m44.51 kB[39m[2m | [22m
+[32mchunk-JKFFZVDC.js[39m  [2m | [22m[2mproducts-page-component[22m      [2m | [22m [36m38.78 kB[39m[2m | [22m
+[32mchunk-TSFCOSLP.js[39m  [2m | [22m[2mhorses-page-component[22m        [2m | [22m [36m33.74 kB[39m[2m | [22m
+[32mchunk-K643WU7C.js[39m  [2m | [22m[2mshell-component[22m              [2m | [22m [36m32.45 kB[39m[2m | [22m
+[32mchunk-7FVQSZO7.js[39m  [2m | [22m[2mhorse-edit-page-component[22m    [2m | [22m [36m22.34 kB[39m[2m | [22m
+[32mchunk-TAPYROAA.js[39m  [2m | [22m[2mproduct-edit-page-component[22m  [2m | [22m [36m21.27 kB[39m[2m | [22m
+[32mchunk-PR6FBIYP.js[39m  [2m | [22m[2musers-page-component[22m         [2m | [22m [36m16.60 kB[39m[2m | [22m
+[32mchunk-M62RGO3H.js[39m  [2m | [22m[2mauth-page-component[22m          [2m | [22m [36m15.25 kB[39m[2m | [22m
+[32mchunk-Y5ZKEGPP.js[39m  [2m | [22m[2minventory-page-component[22m     [2m | [22m [36m15.16 kB[39m[2m | [22m
+[32mchunk-VX6T5HSX.js[39m  [2m | [22m[2mhorse-create-page-component[22m  [2m | [22m [36m13.52 kB[39m[2m | [22m
+[32mchunk-GDK7O6DO.js[39m  [2m | [22m[2mdashboard-page-component[22m     [2m | [22m [36m13.25 kB[39m[2m | [22m
+[32mchunk-2M5WL7XE.js[39m  [2m | [22m[2mproduct-create-page-component[22m[2m | [22m [36m11.91 kB[39m[2m | [22m
+[32mchunk-AQF4R2SV.js[39m  [2m | [22m[2m-[22m                            [2m | [22m  [36m5.72 kB[39m[2m | [22m
+[2m...and 6 more lazy chunks files. Use "--verbose" to show all the files.[22m
+
+Application bundle generation complete. [0.431 seconds]
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m               [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                [2m | [22m [36m9.33 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m               [2m | [22m[1mRaw size[22m
+[32mchunk-4OZBUALV.js[39m  [2m | [22m[2mraces-page-component[22m[2m | [22m[36m49.13 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.646 seconds]
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m               [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                [2m | [22m [36m9.33 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m               [2m | [22m[1mRaw size[22m
+[32mchunk-ACZ7UCSX.js[39m  [2m | [22m[2mraces-page-component[22m[2m | [22m[36m49.28 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.514 seconds]
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m [2m | [22m[1mRaw size[22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m[2m | [22m[36m25.38 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.055 seconds]
+
+Stylesheet update sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                      [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                       [2m | [22m [36m9.33 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                      [2m | [22m[1mRaw size[22m
+[32mchunk-TTV7UJLZ.js[39m  [2m | [22m[2mproduct-edit-page-component[22m[2m | [22m[36m21.64 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.537 seconds]
+
+Component update sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                    [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                     [2m | [22m [36m9.33 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                    [2m | [22m[1mRaw size[22m
+[32mchunk-P7XWSLEX.js[39m  [2m | [22m[2mhorse-edit-page-component[22m[2m | [22m[36m22.71 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.463 seconds]
+
+Component update sent to client(s).
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: read EPIPE
+    at TTY.onStreamRead (node:internal/stream_base_commons:216:20)
+Emitted 'error' event on Interface instance at:
+    at ReadStream.onerror (node:internal/readline/interface:259:10)
+    at ReadStream.emit (node:events:508:20)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  errno: -4047,
+  code: 'EPIPE',
+  syscall: 'read'
+}
+
+Node.js v25.6.0

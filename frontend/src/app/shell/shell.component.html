@@ -1,0 +1,125 @@
+<mat-sidenav-container class="shell">
+  <mat-sidenav
+    #drawer
+    [mode]="isMobile() ? 'over' : 'side'"
+    [opened]="isMobile() ? mobileDrawerOpen() : true"
+    class="sidenav"
+    [disableClose]="!isMobile()"
+    (backdropClick)="mobileDrawerOpen.set(false)"
+  >
+    <div class="nav-head">
+        <span class="logo">HC</span>
+        <div>
+          <div class="nav-title">Hipodromo Chupivacca</div>
+          <div class="nav-sub">{{ auth.user()?.role }}</div>
+        </div>
+      </div>
+    <mat-divider />
+    <mat-nav-list>
+      @for (link of navLinks(); track link.path) {
+        <a
+          mat-list-item
+          [routerLink]="['/app', link.path]"
+          routerLinkActive="active-link"
+          [routerLinkActiveOptions]="{ exact: true }"
+          (click)="closeDrawerAfterNav()"
+        >
+          @if (link.icon === 'horseshoe') {
+            <mat-icon matListItemIcon svgIcon="horseshoe" aria-hidden="true" />
+          } @else {
+            <mat-icon matListItemIcon>{{ link.icon }}</mat-icon>
+          }
+          <span matListItemTitle>{{ link.label }}</span>
+        </a>
+      }
+    </mat-nav-list>
+  </mat-sidenav>
+
+  <mat-sidenav-content class="main">
+    <mat-toolbar class="toolbar" color="primary">
+      @if (isMobile()) {
+        <button mat-icon-button type="button" aria-label="Abrir menu" (click)="toggleDrawer()">
+          <mat-icon aria-hidden="true">menu</mat-icon>
+        </button>
+      }
+      <span class="toolbar-title">{{ shellTitle() }}</span>
+      <span class="spacer"></span>
+      <a
+        class="cart-chip"
+        matTooltip="Ver carrito"
+        [routerLink]="['/app', 'carrito']"
+        [class.cart-chip--empty]="cart.totalQty() === 0"
+        [attr.aria-label]="'Carrito, ' + cart.totalQty() + ' artículos'"
+      >
+        <mat-icon aria-hidden="true">shopping_cart</mat-icon>
+        <span>{{ cart.totalQty() }}</span>
+      </a>
+      @if (canSwitchMode()) {
+        <button mat-stroked-button type="button" class="toolbar-btn" (click)="toggleMode()">
+          {{ modeButtonLabel() }}
+        </button>
+      }
+      <button
+        mat-icon-button
+        type="button"
+        (click)="theme.toggle()"
+        [attr.aria-label]="theme.dark() ? 'Cambiar a tema claro' : 'Cambiar a tema oscuro'"
+      >
+        <mat-icon aria-hidden="true">{{ theme.dark() ? 'light_mode' : 'dark_mode' }}</mat-icon>
+      </button>
+      <button mat-icon-button type="button" [matMenuTriggerFor]="userMenu" aria-label="Menú de usuario">
+        <mat-icon aria-hidden="true">account_circle</mat-icon>
+      </button>
+      <mat-menu #userMenu="matMenu">
+        <div class="menu-head">
+          <div class="avatar">{{ initials() }}</div>
+          <div>
+            <strong>{{ auth.user()?.username }}</strong>
+            <div class="muted">{{ auth.user()?.email }}</div>
+          </div>
+        </div>
+        <mat-divider />
+        <button mat-menu-item disabled>
+          <mat-icon>badge</mat-icon>
+          <span>Rol: {{ auth.user()?.role }}</span>
+        </button>
+        <a mat-menu-item [routerLink]="['/app', 'carrito']">
+          <mat-icon>shopping_cart</mat-icon>
+          <span>Carrito ({{ cart.totalQty() }} ítem(s))</span>
+        </a>
+        <a mat-menu-item [routerLink]="['/app', 'pedidos']">
+          <mat-icon>receipt_long</mat-icon>
+          <span>Pedidos</span>
+        </a>
+        <button mat-menu-item (click)="logout()">
+          <mat-icon>logout</mat-icon>
+          <span>Salir</span>
+        </button>
+      </mat-menu>
+    </mat-toolbar>
+
+    <div class="content">
+      @if (data.isLoading()) {
+        <div class="loading-bar" aria-live="polite">
+          <mat-progress-spinner diameter="20" mode="indeterminate" aria-hidden="true" />
+          <span>Cargando datos...</span>
+        </div>
+      }
+      @if (data.loadError()) {
+        <div class="load-error" role="alert">
+          <mat-icon>cloud_off</mat-icon>
+          <span class="load-error-text">{{ data.loadError() }}</span>
+          <button mat-stroked-button type="button" class="load-error-retry" (click)="retryDataLoad()">
+            Reintentar
+          </button>
+        </div>
+      }
+      <router-outlet />
+      <footer class="app-footer">
+        <span>Hipodromo Chupivacca</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <span>v{{ appVersion }}</span>
+      </footer>
+    </div>
+  </mat-sidenav-content>
+</mat-sidenav-container>

@@ -1,0 +1,185 @@
+<div class="head">
+  <h1>Carrito</h1>
+  <p class="lead">Revisa cantidades y total. Los productos respetan el stock disponible.</p>
+</div>
+
+@if (cart.lines().length === 0) {
+  <mat-card class="empty-card">
+    <mat-card-content>
+      <mat-icon class="empty-ico">shopping_cart</mat-icon>
+      <h2>Tu carrito está vacío</h2>
+      <p>Añade productos desde el catálogo o ejemplares desde el marketplace.</p>
+      <div class="empty-actions">
+        <a mat-flat-button color="primary" [routerLink]="['/app', 'productos']">Ir a productos</a>
+        <a mat-stroked-button [routerLink]="['/app', 'ejemplares']">Ver ejemplares</a>
+      </div>
+    </mat-card-content>
+  </mat-card>
+} @else {
+  <mat-card class="table-card">
+    <mat-card-content>
+      <div class="lines">
+        @for (line of cart.lines(); track line.key) {
+          <div class="line">
+            <div class="line-main">
+              <span class="badge" [class.product]="line.kind === 'product'" [class.horse]="line.kind === 'horse'">
+                {{ line.kind === 'horse' ? 'Ejemplar' : 'Producto' }}
+              </span>
+              <span class="label">{{ line.label }}</span>
+            </div>
+            <div class="line-price">
+              @if (line.kind === 'horse' && line.price === 0) {
+                <span class="unit">Consultar</span>
+              } @else {
+                <span class="unit">{{ line.price | number : '1.2-2' }} USD</span>
+              }
+            </div>
+            <div class="line-qty">
+              <button
+                mat-icon-button
+                type="button"
+                [disabled]="line.qty <= 1"
+                (click)="dec(line)"
+                aria-label="Menos"
+              >
+                <mat-icon>remove</mat-icon>
+              </button>
+              <span class="qty-val">{{ line.qty }}</span>
+              <button
+                mat-icon-button
+                type="button"
+                [disabled]="line.qty >= maxQty(line)"
+                (click)="inc(line)"
+                [matTooltip]="'Máx. permitido: ' + maxQty(line)"
+                [matTooltipDisabled]="line.kind === 'horse'"
+                aria-label="Más"
+              >
+                <mat-icon>add</mat-icon>
+              </button>
+            </div>
+            <div class="line-sub">
+              @if (line.kind === 'horse' && line.price === 0) {
+                <span>—</span>
+              } @else {
+                <span>{{ lineTotal(line) | number : '1.2-2' }} USD</span>
+              }
+            </div>
+            <button mat-icon-button type="button" class="line-remove" (click)="remove(line)" aria-label="Quitar">
+              <mat-icon>delete_outline</mat-icon>
+            </button>
+          </div>
+          <mat-divider />
+        }
+      </div>
+
+      <div class="footer">
+        <div class="footer-actions">
+          <button mat-stroked-button type="button" color="warn" (click)="clear()">Vaciar carrito</button>
+        </div>
+        <div class="totals">
+          <div class="total-row">
+            <span>Ítems</span>
+            <strong>{{ cart.totalQty() }}</strong>
+          </div>
+          <div class="total-row">
+            <span>Subtotal carrito</span>
+            <strong>{{ cart.subtotal() | number : '1.2-2' }} USD</strong>
+          </div>
+          <div class="total-row grand">
+            <span>Total a pagar</span>
+            <strong>{{ payableTotal() | number : '1.2-2' }} USD</strong>
+          </div>
+          @if (hasHorseLines()) {
+            <p class="pay-note">
+              Hay ejemplares en el carrito. Para pagar en línea, retíralos y deja solo productos.
+            </p>
+          }
+          <button mat-flat-button color="primary" class="checkout" type="button" (click)="openPayment()">
+            Ir al pago
+          </button>
+        </div>
+      </div>
+
+      @if (isPaymentOpen()) {
+        <mat-divider class="payment-divider" />
+        <div class="payment-wrap">
+          <div class="payment-head">
+            <h3>Pago del pedido</h3>
+            <p>Completa los datos para registrar la compra sin salir del carrito.</p>
+          </div>
+
+          <form [formGroup]="paymentForm" class="payment-form" (ngSubmit)="payNow()">
+            <div class="form-grid">
+              <mat-form-field appearance="outline">
+                <mat-label>Nombre del comprador</mat-label>
+                <input matInput formControlName="customerName" />
+              </mat-form-field>
+
+              <mat-form-field appearance="outline">
+                <mat-label>Correo</mat-label>
+                <input matInput type="email" formControlName="email" />
+              </mat-form-field>
+
+              <mat-form-field appearance="outline">
+                <mat-label>Documento</mat-label>
+                <input matInput formControlName="documentNumber" />
+              </mat-form-field>
+
+              <mat-form-field appearance="outline">
+                <mat-label>Método de pago</mat-label>
+                <mat-select formControlName="paymentMethod">
+                  <mat-option value="CARD">Tarjeta</mat-option>
+                  <mat-option value="TRANSFER">Transferencia</mat-option>
+                </mat-select>
+              </mat-form-field>
+            </div>
+
+            @if (isCardPayment) {
+              <div class="form-grid card-grid">
+                <mat-form-field appearance="outline">
+                  <mat-label>Titular de la tarjeta</mat-label>
+                  <input matInput formControlName="cardHolder" />
+                </mat-form-field>
+
+                <mat-form-field appearance="outline">
+                  <mat-label>Número de tarjeta</mat-label>
+                  <input matInput formControlName="cardNumber" inputmode="numeric" maxlength="19" />
+                </mat-form-field>
+
+                <mat-form-field appearance="outline">
+                  <mat-label>Vencimiento (MM/AA)</mat-label>
+                  <input matInput formControlName="cardExpiry" maxlength="5" />
+                </mat-form-field>
+
+                <mat-form-field appearance="outline">
+                  <mat-label>CVV</mat-label>
+                  <input matInput formControlName="cardCvv" inputmode="numeric" maxlength="4" />
+                </mat-form-field>
+              </div>
+            }
+
+            <div class="payment-summary">
+              <div>
+                <span>Productos a pagar:</span>
+                <strong>{{ payableQty() }}</strong>
+              </div>
+              <div>
+                <span>Total:</span>
+                <strong>{{ payableTotal() | number : '1.2-2' }} USD</strong>
+              </div>
+            </div>
+
+            <div class="payment-actions">
+              <button mat-stroked-button type="button" (click)="closePayment()" [disabled]="isPaying()">
+                Cancelar
+              </button>
+              <button mat-flat-button color="primary" type="submit" [disabled]="isPaying()">
+                {{ isPaying() ? 'Procesando pago...' : 'Pagar ahora' }}
+              </button>
+            </div>
+          </form>
+        </div>
+      }
+    </mat-card-content>
+  </mat-card>
+}
